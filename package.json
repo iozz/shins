@@ -37,22 +37,22 @@
     "cheerio": "^1.0.0-rc.2",
     "chokidar": "^3.0.2",
     "compression": "^1.6.2",
-    "ejs": "^2.5.1",
+    "ejs": "^6.0.1",
     "express": "^4.15.5",
     "highlightjs": "^9.10.0",
-    "markdown-it": "^10.0.0",
+    "markdown-it": "^14.2.0",
     "markdown-it-attrs": "^1.2.1",
     "markdown-it-emoji": "^1.4.0",
     "markdown-it-lazy-headers": "^0.1.3",
     "opn": "^5.2.0",
-    "sanitize-html": "^1.15.0",
+    "sanitize-html": "^2.12.1",
     "tiny-opts-parser": "0.0.3",
     "uglify-js": "^2.7.4",
     "yaml": "^1.7.0"
   },
   "devDependencies": {
-    "ejs-lint": "^0.2.0",
-    "node-sass": "^4.12.0",
-    "node-sass-asset-functions": "^0.1.0"
+    "ejs-lint": "^2.0.1",
+    "node-sass": "^9.0.0",
+    "node-sass-asset-functions": "^1.0.0"
   }
 }
